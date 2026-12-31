@@ -1,0 +1,36 @@
+{
+  "Election 1" : {
+    "Candidates": ["Candidate 1", "Candidate 2", "Candidate 3", "Candidate 4"],
+    "Votes" : {
+      "Vote 1": {
+        "Most": ["Candidate 1", "Candidate 2"],
+        "Least": ["Candidate 4", "Candidate 3"]
+      },
+      "Vote 2": {
+        "Most": ["Candidate 3", "Candidate 1"],
+        "Least": ["Candidate 2"]
+      },
+      "Vote 3": {
+        "Most": ["Candidate 4"],
+        "Least": ["Candidate 1", "Candidate 3"]
+      }
+    }
+  },
+  "Election 2" : {
+    "Candidates": ["Candidate 1", "Candidate 2", "Candidate 3", "Candidate 4"],
+    "Votes" : {
+      "Vote 1": {
+        "Most": ["Candidate 1", "Candidate 2"],
+        "Least": ["Candidate 4", "Candidate 3"]
+      },
+      "Vote 2": {
+        "Most": ["Candidate 3", "Candidate 1"],
+        "Least": ["Candidate 2"]
+      },
+      "Vote 3": {
+        "Most": ["Candidate 4"],
+        "Least": ["Candidate 1", "Candidate 3"]
+      }
+    }
+  }
+}
